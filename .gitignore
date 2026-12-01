@@ -1,0 +1,16 @@
+# Lamps 本地认证与作品信息（含认证 Key，禁止提交）
+.lamps/
+
+# 本地 Agent 技能包
+.agents/
+
+# 原始单文件备份与项目内部资料
+index.original.html
+PROJECT.md
+split-report.json
+game-info.json
+meta.json
+游戏说明.md
+
+# 已停用的厂商 SDK（游戏不再加载）
+vendor/
